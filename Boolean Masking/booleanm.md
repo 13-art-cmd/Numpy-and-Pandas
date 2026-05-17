@@ -1,0 +1,2 @@
+->Boolean masking is used to filter out the data
+->Heavily used in data cleaning , ML preprocessing, Real datasets.
