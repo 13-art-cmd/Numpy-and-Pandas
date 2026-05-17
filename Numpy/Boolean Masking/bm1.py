@@ -10,7 +10,7 @@ import numpy as np
 a = np.linspace(1,10,8,dtype = 'int64')
 print(a)
 
-mask1 = a>4
+mask1 = a>4  #This is boolean masking
 print(mask1)   #will print an array of boolean values which haven't satisfied the above condition
 print(a[mask1].reshape(2,2))
 
